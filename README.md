@@ -2,9 +2,23 @@
 
 Structured shift handoffs for clinic and community health teams.
 
-Built for the [Mind the Product World Product Day 2025](https://www.mindtheproduct.com/) hackathon.
+Built for the [Mind the Product World Product Day 2026](https://www.mindtheproduct.com/) hackathon.
 
 ![ClearShift](screenshot.png)
+
+## Live demo
+
+[![ClearShift live app on Vercel](screenshot.png)](https://project-ak4dq.vercel.app/)
+
+**Open the live app:** https://project-ak4dq.vercel.app/
+
+ClearShift is live on Vercel. The landing page shows a sample handoff card; use End my shift to try the handoff form and View handoffs to see the feed.
+
+- **What is real:** the deployed Next.js app, the Supabase handoff table and the Claude API summary. The app was built and deployed inside the hackathon window.
+- **What is simulated:** nothing. This is the real hackathon build. Use sample entries only and never enter real patient information.
+- **Local:** the running locally section below lists the environment variables and the Supabase table.
+
+Story page: https://dwijjoshi14.github.io/#/work/clearshift · Portfolio: https://dwijjoshi14.github.io/
 
 ---
 
@@ -97,9 +111,9 @@ app/
 
 ---
 
-## Live demo
+## Live link
 
-[project-ak4dq-pu47a3emu-dwij-joshi-s-projects.vercel.app/](https://project-ak4dq-pu47a3emu-dwij-joshi-s-projects.vercel.app/)
+[project-ak4dq.vercel.app](https://project-ak4dq.vercel.app/)
 
 ---
 
