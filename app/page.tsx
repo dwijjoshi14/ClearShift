@@ -161,7 +161,7 @@ export default function Home() {
               borderRadius: 'var(--radius)',
               borderLeft: '2px solid var(--border-strong)',
             }}>
-              <p style={{ fontSize: '10px', fontWeight: 500, textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--text-muted)', marginBottom: '5px' }}>AI brief</p>
+              <p style={{ fontSize: '10px', fontWeight: 500, textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--text-muted)', marginBottom: '5px' }}>Shift brief</p>
               <p style={{ fontSize: '12px', color: 'var(--text-secondary)', lineHeight: 1.65 }}>Shift flagged for attention with open items requiring follow-up. Review key events before proceeding.</p>
             </div>
           </div>

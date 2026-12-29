@@ -4,8 +4,6 @@ Structured shift handoffs for clinic and community health teams.
 
 Built for the [Mind the Product World Product Day 2026](https://www.mindtheproduct.com/) hackathon.
 
-![ClearShift](screenshot.png)
-
 ## Live demo
 
 [![ClearShift live app on Vercel](screenshot.png)](https://project-ak4dq.vercel.app/)
@@ -14,7 +12,8 @@ Built for the [Mind the Product World Product Day 2026](https://www.mindtheprodu
 
 ClearShift is live on Vercel. The landing page shows a sample handoff card; use End my shift to try the handoff form and View handoffs to see the feed.
 
-- **What is real:** the deployed Next.js app, the Supabase handoff table and the Claude API summary. The app was built and deployed inside the hackathon window.
+- **What is real:** the deployed Next.js app and the Supabase handoff table. The app was built and deployed inside the hackathon window.
+- **What the brief is:** a short template summary built in the browser from the flag level and whether open items exist (`generateSummary` in `app/handoff/page.tsx`). It is not an AI or Claude API call, and it does not read the key events text. I would rather label it honestly than dress it up.
 - **What is simulated:** nothing. This is the real hackathon build. Use sample entries only and never enter real patient information.
 - **Local:** the running locally section below lists the environment variables and the Supabase table.
 
@@ -34,7 +33,7 @@ ClearShift gives outgoing staff a structured two-minute form to capture what hap
 
 - **End-of-shift form** — staff fill in what happened, any open items, and set a flag level (All clear / Heads up / Needs attention)
 - **Handoff feed** — incoming staff see the most recent handoffs in order, colour-coded by urgency
-- **AI brief** — one tap generates a plain-English summary of any handoff card, built for tired eyes at shift change
+- **Shift brief** — one tap builds a plain-English template summary from the flag level and open items, for tired eyes at shift change
 
 ---
 
@@ -88,7 +87,7 @@ create table handoffs (
 );
 ```
 
-RLS is disabled for the hackathon demo. For production use, add row-level security policies.
+RLS is disabled for the hackathon demo, which means anyone with the anon key can read the table. Sample entries only, never real patient information. For production use, add row-level security policies and authentication first.
 
 ---
 

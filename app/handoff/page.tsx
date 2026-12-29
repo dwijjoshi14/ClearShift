@@ -47,8 +47,6 @@ function HandoffListInner() {
         .select('*')
         .order('shift_date', { ascending: false })
         .limit(20)
-      console.log('data:', data)
-      console.log('error:', error)
       setHandoffs(data ?? [])
       setLoading(false)
     }
@@ -117,7 +115,7 @@ function HandoffListInner() {
 
                 {summaries[h.id] ? (
                   <div className={styles.summaryBox}>
-                    <p className={styles.summaryLabel}>AI brief</p>
+                    <p className={styles.summaryLabel}>Shift brief</p>
                     <p className={styles.summaryText}>{summaries[h.id]}</p>
                   </div>
                 ) : (
