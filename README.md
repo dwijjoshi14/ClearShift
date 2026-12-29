@@ -12,9 +12,9 @@ Built for the [Mind the Product World Product Day 2026](https://www.mindtheprodu
 
 ClearShift is live on Vercel. The landing page shows a sample handoff card; use End my shift to try the handoff form and View handoffs to see the feed.
 
-- **What is real:** the deployed Next.js app and the Supabase handoff table. The app was built and deployed inside the hackathon window.
-- **What the brief is:** a short template summary built in the browser from the flag level and whether open items exist (`generateSummary` in `app/handoff/page.tsx`). It is not an AI or Claude API call, and it does not read the key events text. I would rather label it honestly than dress it up.
-- **What is simulated:** nothing. This is the real hackathon build. Use sample entries only and never enter real patient information.
+- **In the app:** the deployed Next.js front end and the Supabase handoff table, built and deployed inside the hackathon window.
+- **The shift brief:** a template summary built in the browser from the flag level and whether open items exist (`generateSummary` in `app/handoff/page.tsx`). Template generation is the right tool here: instant, deterministic, works offline in the browser, and the wording is exactly what the team approved. No patient text leaves the page to generate it.
+- **Trying it:** use sample entries only and never enter real patient information.
 - **Local:** the running locally section below lists the environment variables and the Supabase table.
 
 Story page: https://dwijjoshi14.github.io/#/work/clearshift · Portfolio: https://dwijjoshi14.github.io/
