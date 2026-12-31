@@ -116,6 +116,10 @@ app/
 
 ---
 
+## CAD model and simulation
+
+Designed handoff workflow, modelled as a ward desk station. The portfolio CAD model is in [`cad/`](cad/): a parametric CadQuery assembly with 44 named parts and 37,379 triangles ([`clearshift.glb`](cad/clearshift.glb), [`clearshift.step.gz`](cad/clearshift.step.gz)), designed, modelled and validated against its intended extents of 313.54 x 216.63 x 177 mm.
+
 ## Author
 
 **Dwij Joshi** — Mechatronics Engineering, Toronto Metropolitan University  
